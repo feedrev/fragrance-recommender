@@ -1,0 +1,41 @@
+{
+    "mode": "computed",
+    "items": [
+        {
+            "id": "U902",
+            "score": 0.592592592593,
+            "shared": {
+                "accords": [
+                    "морской"
+                ],
+                "notes": [
+                    "лимон",
+                    "мускус"
+                ],
+                "families": []
+            }
+        },
+        {
+            "id": "M901",
+            "score": 0.1375,
+            "shared": {
+                "accords": [
+                    "свежий"
+                ],
+                "notes": [],
+                "families": []
+            }
+        },
+        {
+            "id": "M902",
+            "score": 0.1375,
+            "shared": {
+                "accords": [
+                    "свежий"
+                ],
+                "notes": [],
+                "families": []
+            }
+        }
+    ]
+}

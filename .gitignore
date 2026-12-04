@@ -1,0 +1,19 @@
+# Local configuration and editor state
+/.idea/
+/.vscode/
+/prompt.txt
+.env
+.env.*
+!.env.example
+.npmrc
+/auth.json
+/backend/auth.json
+
+# Logs, exports of HTTP traffic and browser session state
+*.log
+*.har
+**/playwright/.auth/
+storage-state*.json
+storageState*.json
+cookies*.json
+*.local
